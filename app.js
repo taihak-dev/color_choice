@@ -732,7 +732,7 @@ function shareResults() {
     else emojiBlock += '🟥';
   });
   
-  const shareText = `DIALED // COLOR CHALLENGE (${diffStr})\n최종 스코어: ${grandScore.toFixed(2)} / 30.00 만점\n결과 분석: ${emojiBlock}\n\n당신의 색상 복원 감각을 다이얼 해보세요!\nPlay here: https://dialed.gg/color`;
+  const shareText = `DIALED // COLOR CHALLENGE (${diffStr})\n최종 스코어: ${grandScore.toFixed(2)} / 30.00 만점\n결과 분석: ${emojiBlock}\n\n당신의 색상 복원 감각을 테스트해 보세요!\nPlay here: https://color-choice.vercel.app/`;
   
   navigator.clipboard.writeText(shareText).then(() => {
     showToast('공유용 분석 결과가 클립보드에 복사되었습니다! 소셜 미디어에 붙여넣기(Ctrl+V) 해보세요.');
